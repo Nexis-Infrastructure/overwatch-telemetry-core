@@ -53,7 +53,7 @@ Higher tiers are not available through public self-service enrollment. Contact y
 
 ## Support
 
-For CLI bugs, open an issue in this repository. For account/access requests, contact `partners@velosec.io`.
+For CLI bugs, open an issue in this repository. For account/access requests, contact `partners@velosec`.
 
 ---
 **License:** Apache 2.0
