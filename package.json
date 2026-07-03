@@ -1,0 +1,31 @@
+{
+  "name": "@velosec/overwatch-cli",
+  "version": "1.8.9",
+  "description": "Command-line tools for fleet managers utilizing the VeloSec Overwatch fleet optimization framework.",
+  "type": "module",
+  "bin": {
+    "overwatch-cli": "./bin/overwatch-cli.js"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/smoke.test.js"
+  },
+  "keywords": [
+    "velosec",
+    "overwatch",
+    "fleet-management",
+    "cli",
+    "telemetry"
+  ],
+  "author": "VeloSec Systems Infrastructure Team",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VeloSec-Public/overwatch-cli-tools.git"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
